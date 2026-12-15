@@ -8,6 +8,8 @@ An agent skill that turns a rough idea, vague request, or draft prompt into a st
 requirement-polish/
 ├── SKILL.md
 ├── README.md
+├── agents/
+│   └── openai.yaml
 └── references/
     ├── step-0-restate.md
     ├── step-1-reframe.md

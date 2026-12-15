@@ -1,0 +1,71 @@
+\newcommand{\eg}{e.g.\xspace}
+\newcommand{\ie}{i.e.\xspace}
+\newcommand{\etal}{et al.\xspace}
+\newcommand{\term}[1]{\textit{#1}}
+
+\lstdefinestyle{cStyle}{
+    language=C,
+    basicstyle=\ttfamily\small,
+    keywordstyle=\bfseries\color{blue!70!black},
+    commentstyle=\color{green!50!black},
+    stringstyle=\color{red!60!black},
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    frame=single,
+    rulecolor=\color{black!30},
+    breaklines=true,
+    tabsize=4,
+    showstringspaces=false,
+    captionpos=b
+}
+
+\lstdefinestyle{pyStyle}{
+    language=Python,
+    basicstyle=\ttfamily\small,
+    keywordstyle=\bfseries\color{blue!70!black},
+    commentstyle=\color{green!50!black},
+    stringstyle=\color{red!60!black},
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    frame=single,
+    rulecolor=\color{black!30},
+    breaklines=true,
+    tabsize=4,
+    showstringspaces=false,
+    captionpos=b
+}
+
+\tikzset{
+    flow/start/.style   = {rectangle, rounded corners, draw=black, thick,
+                            minimum width=2.4cm, minimum height=0.8cm,
+                            align=center, font=\small},
+    flow/proc/.style    = {rectangle, draw=black, thick,
+                            minimum width=2.6cm, minimum height=0.8cm,
+                            align=center, font=\small},
+    flow/decide/.style  = {diamond, draw=black, thick, aspect=2,
+                            inner sep=1pt, align=center, font=\small},
+    flow/io/.style      = {trapezium, trapezium left angle=70, trapezium right angle=110,
+                            draw=black, thick, minimum width=2.4cm, minimum height=0.8cm,
+                            align=center, font=\small},
+    flow/arrow/.style   = {-{Latex[length=2mm]}, thick},
+    block/module/.style = {rectangle, draw=black, thick, fill=blue!8,
+                            minimum width=2.4cm, minimum height=1.0cm,
+                            align=center, font=\small},
+    block/bus/.style    = {rectangle, draw=black, thick, fill=gray!15,
+                            minimum width=6cm, minimum height=0.5cm,
+                            align=center, font=\small},
+    block/signal/.style = {-{Latex[length=2mm]}, thick}
+}
+
+\pgfplotsset{
+    thesis/.style={
+        width=0.78\linewidth,
+        height=6cm,
+        grid=major,
+        grid style={dashed, gray!30},
+        tick label style={font=\small},
+        label style={font=\small},
+        legend style={font=\small, draw=none, fill=none, at={(0.98,0.02)}, anchor=south east},
+        every axis plot/.append style={thick}
+    }
+}

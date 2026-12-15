@@ -8,6 +8,8 @@
 requirement-polish-zh/
 ├── SKILL.md
 ├── README.md
+├── agents/
+│   └── openai.yaml
 └── references/
     ├── step-0-restate.md
     ├── step-1-reframe.md

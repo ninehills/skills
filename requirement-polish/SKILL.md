@@ -1,6 +1,7 @@
 ---
 name: requirement-polish
 description: "Turn a rough idea, vague request, or draft prompt into a deep, copy-ready task brief and verification checklist for an AI coding agent. Use when the user wants to clarify requirements, frame an ambiguous technical problem, sharpen a coding prompt, or prepare an unattended agent run before implementation."
+disable-model-invocation: true
 ---
 
 # Requirement Polish

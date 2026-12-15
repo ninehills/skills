@@ -1,6 +1,7 @@
 ---
 name: requirement-polish-zh
 description: "将模糊想法、初步需求或草稿提示词梳理为可直接交给 AI 编程工具执行的任务说明与验收核对表。当用户希望澄清开发需求、界定含糊的技术问题、深化编程提示词，或为长时间无人值守任务制定执行规范时使用。"
+disable-model-invocation: true
 ---
 
 # 需求打磨与任务说明生成

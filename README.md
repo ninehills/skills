@@ -1,21 +1,17 @@
 # Skills
 
-Agent 技能仓库。
+Agent 技能仓库。仓库内全部技能默认标记为仅显式调用（`SKILL.md` 设置 `disable-model-invocation: true`，`agents/openai.yaml` 设置 `allow_implicit_invocation: false`），不占用默认系统提示词配额。
 
 ## 技能列表
 
 | 目录 | 说明 | 来源 |
 | --- | --- | --- |
+| [latex-thesis-writing](latex-thesis-writing/) | 中文学位论文 LaTeX 工程搭建、高校模板适配、TikZ/PGFPlots 矢量图表、去 AI 痕迹润色与盲审定稿复盘 | [zuoliangyu/LaTeX-Thesis-Writing](https://github.com/zuoliangyu/LaTeX-Thesis-Writing)、[jinhui-skills](https://github.com/LSTM-Kirigaya/jinhui-skills) |
 | [requirement-polish](requirement-polish/) | 将模糊想法或草稿提示词梳理为结构化任务说明与交付前核对表（英文版） | [colaskill.com/zh/requirement-polish](https://colaskill.com/zh/requirement-polish/) |
 | [requirement-polish-zh](requirement-polish-zh/) | 将模糊想法或草稿提示词梳理为结构化任务说明与交付前核对表（中文版） | [colaskill.com/zh/requirement-polish](https://colaskill.com/zh/requirement-polish/) |
 
-## 目录结构
+## 调用方式
 
-每个技能目录包含：
-
-```text
-<skill-name>/
-├── SKILL.md       # 技能定义与触发说明
-├── README.md      # 简要说明与来源引用
-└── references/    # 按阶段按需读取的参考文档
-```
+- Claude Code / Cursor / VS Code Copilot：`/skill-name`
+- Pi：`/skill:skill-name`
+- OpenAI Codex：`$skill-name`
