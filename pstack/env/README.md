@@ -9,6 +9,10 @@
 | 环境标识 | 适配文档 | 适用运行环境 |
 | --- | --- | --- |
 | `zeron` | [`zeron.md`](./zeron.md) | Zeron 多智能体编排环境（通过 `zeron` CLI 管理多 Harness 与模型目录、`create_chat` / `create_chats` 异步子会话派发、`read_chat` 会话记录审计、`run_command` 跨设备与后台命令、`show_visual` / `show_image` 内联可视化）。 |
+| `codex` | [`codex.md`](./codex.md) | OpenAI Codex CLI 与 Codex Desktop 环境（`spawn_agent` / `wait` / `send_input` / `close_agent` 原生多智能体与 `codex exec` 子进程隔离、`models_cache.json` 与 `.codex/agents/*.toml` 角色配置、`state_5.sqlite` / `thread_history_1.sqlite` 会话审计）。 |
+| `claude-code` | [`claude-code.md`](./claude-code.md) | Anthropic Claude Code CLI 与 IDE 扩展环境（`Agent` 工具 `general-purpose` / `Explore` 派发、`isolation: "worktree"` 隔离、`TodoWrite` / `AskUserQuestion` 交互、`~/.claude/projects/<slug>/` JSONL 会话审计）。 |
+| `antigravity` | [`antigravity.md`](./antigravity.md) | Google Antigravity CLI（`agy`）、Antigravity 2.0 桌面端与 IDE 环境（`invoke_subagent` 档位与 `Workspace` 分支隔离、`run_workflow` 动态 Python 编排、可选 `agy-powertools_external` 跨厂商 MCP 委托、`schedule` 定时唤醒与 `brain/<id>` 会话日志审计）。 |
+| `herdr-app` | [`herdr-app.md`](./herdr-app.md) | Herdr 多终端团队编排环境（通过 `hc` 启动持久交互式多 CLI 成员终端、`TEAM.md` 静态通讯录与低频回报纪律、`hc wait --children` 按事件等待、跨机执行以及 `herdr-app` 窗口 Tab 命名与帧截图核验）。 |
 | `generic` | 下文通用基线 | 尚未提供专用 `env/<name>.md` 的独立 CLI 或 IDE 智能体环境，直接调用宿主原生的子智能体、清单与终端工具。 |
 
 ## 通用回退基线（`env=generic`）

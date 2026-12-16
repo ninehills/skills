@@ -10,7 +10,7 @@ color: yellow
 
 Let `<pstack-dir>` be the absolute path of the folder containing this `SKILL.md`. All bundled modules live inside `<pstack-dir>`:
 
-- Environment adapters: `env/README.md` and `env/<env>.md` (for example `env/zeron.md`)
+- Environment adapters: `env/README.md` and `env/<env>.md` (`zeron`, `codex`, `claude-code`, `antigravity`, `herdr-app`)
 - Playbooks (22): `playbooks/<title>.md`
 - Workflows (35): `workflows/<name>.md`
 - Principles (24): `principles/<name>.md`
@@ -38,7 +38,7 @@ Parse the arguments after `/pstack` (after stripping any leading `env=<name>` or
 Before matching a playbook, creating a task checklist, or spawning any subagent, resolve the active runtime environment (`env`):
 
 1. **Check whether `env` is already known.** Look for an explicit `env` in the user's message (such as `env=zeron`, `env: zeron`, or naming the environment), an `env` already selected earlier in this conversation session, or an active `<pstack-dir>/env/<env>.md` path handed down in a parent coordinator's delegate kickoff brief.
-2. **Prompt for `env` first when missing.** In a root session where `env` has not been provided, inspect `env/*.md` (excluding `README.md`) to list available environment adapters (such as `zeron`), plus `generic` for runtimes without a dedicated adapter file. Ask the user to input or select `env` first (using the runtime's structured multiple-choice question tool if available, otherwise a concise prompt in chat), and **stop and wait for their `env` input** before executing task steps.
+2. **Prompt for `env` first when missing.** In a root session where `env` has not been provided, inspect `env/*.md` (excluding `README.md`) to list available environment adapters (such as `zeron`, `codex`, `claude-code`, `antigravity`, `herdr-app`), plus `generic` for runtimes without a dedicated adapter file. Ask the user to input or select `env` first (using the runtime's structured multiple-choice question tool if available, otherwise a concise prompt in chat), and **stop and wait for their `env` input** before executing task steps.
 3. **Load the matching environment guide.** Read [`env/README.md`](env/README.md) and `env/<env>.md` in full (or follow the `generic` baseline in `env/README.md` when `env` is `generic`). If the supplied `env` name has no matching `env/<env>.md` file, list the available environments under `env/` and ask again. Keep the chosen `env` active for subsequent `/pstack` turns in this session unless the user overrides it.
 4. **Propagate `env` to every child agent.** Put both `<pstack-dir>` and `<pstack-dir>/env/<env>.md` in every subagent kickoff brief so child agents inherit the environment contract directly and never prompt the human for `env`.
 

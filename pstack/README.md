@@ -18,7 +18,7 @@
   /pstack 修复滚动在空闲时每 750ms 漂移一次的缺陷，先复现再修复并给出运行证据
   /pstack env=zeron 为存储层新增批量写入接口并完成端到端验证
   ```
-  启动消息未指定 `env=<name>` 时，`Step 0` 会先列出 `env/` 下可用环境（如 `zeron`、`generic`），等待用户输入 `env` 后加载 `env/<env>.md` 再进入执行流程。
+  启动消息未指定 `env=<name>` 时，`Step 0` 会先列出 `env/` 下可用环境（`zeron`、`codex`、`claude-code`、`antigravity`、`herdr-app` 及 `generic`），等待用户输入 `env` 后加载 `env/<env>.md` 再进入执行流程。
 - **调用内置专项工作流（35 项）或工程原则（24 项）**：
   ```text
   /pstack help
@@ -45,7 +45,11 @@ pstack/
 │   └── openai.yaml               # 禁用隐式自动触发配置
 ├── env/                          # 运行环境适配说明目录（中文）
 │   ├── README.md                 # 环境加载规范、generic 通用基线与新增环境适配契约
-│   └── zeron.md                  # Zeron 智能体编排、多 Harness/模型管理与会话审计规范
+│   ├── zeron.md                  # Zeron 多 Harness/模型编排与会话审计规范
+│   ├── codex.md                  # OpenAI Codex CLI / Desktop 子智能体与模型配置规范
+│   ├── claude-code.md            # Anthropic Claude Code Agent 工具与工作树隔离规范
+│   ├── antigravity.md            # Google Antigravity 子智能体、动态工作流与跨厂商扩展规范
+│   └── herdr-app.md              # Herdr（hc + herdr-app）多终端 Agent 团队编排规范
 ├── playbooks/                    # Poteto Mode 的 22 个任务执行剧本
 ├── workflows/                    # 35 个按需加载的专项工作流模块（setup、help、arena、swarm、interrogate 等）
 ├── principles/                   # 24 个按需加载的工程原则模块
