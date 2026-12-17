@@ -4,13 +4,38 @@
     "name": "ninehills"
   },
   "metadata": {
-    "description": "面向工程工作流、中文学位论文 LaTeX 写作、中国专利技术交底书撰写、需求澄清与大模型推理 Roofline 性能优化的显式调用 Agent 技能仓库。"
+    "description": "面向工程工作流、中文学位论文 LaTeX 写作、中国专利技术交底书撰写、需求澄清与大模型推理 Roofline 性能优化的显式调用 Agent 插件与技能市场。"
   },
   "plugins": [
     {
-      "name": "ninehills-skills",
-      "source": ".",
-      "description": "包含 latex-thesis-writing、patent-draft-agent、pstack、requirement-polish、requirement-polish-zh 与 super-reasoning-engine 共 6 个仅显式调用技能。"
+      "name": "latex-thesis-writing",
+      "source": ".plugins/latex-thesis-writing",
+      "description": "中文学位论文（本科、硕士、博士）LaTeX 项目搭建、章节撰写、TikZ/PGFPlots 矢量图表绘制、学术语体润色、编译预检与盲审定稿复盘。"
+    },
+    {
+      "name": "patent-draft-agent",
+      "source": ".plugins/patent-draft-agent",
+      "description": "根据技术方案描述、架构文档或代码实现撰写符合中国专利实务规范的专利技术交底书（覆盖要素核验、现有技术检索、正文与 Mermaid 附图撰写及静态质检）。"
+    },
+    {
+      "name": "pstack",
+      "source": ".plugins/pstack",
+      "description": "通用多环境工程与验证套件（含启动前置 env 加载与 zeron / codex / claude-code / antigravity / herdr-app 中文环境适配、22 个 Playbook、35 个专项工作流与 24 条工程原则）。"
+    },
+    {
+      "name": "requirement-polish",
+      "source": ".plugins/requirement-polish",
+      "description": "Turn a rough idea, vague request, or draft prompt into a deep, copy-ready task brief and verification checklist for an AI coding agent."
+    },
+    {
+      "name": "requirement-polish-zh",
+      "source": ".plugins/requirement-polish-zh",
+      "description": "将模糊想法、初步需求或草稿提示词梳理为可直接交给 AI 编程工具执行的任务说明与验收核对表。"
+    },
+    {
+      "name": "super-reasoning-engine",
+      "source": ".plugins/super-reasoning-engine",
+      "description": "基于 Roofline 模型、信息论访存下界与排队论估算大语言模型推理物理性能上界（SOL），并监督单假设推理内核及服务优化循环。"
     }
   ]
 }

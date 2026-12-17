@@ -1,0 +1,22 @@
+{
+  "name": "latex-thesis-writing",
+  "displayName": "中文 LaTeX 学位论文写作",
+  "version": "1.0.0",
+  "description": "中文学位论文（本科、硕士、博士）LaTeX 项目搭建、章节撰写、TikZ/PGFPlots 矢量图表绘制、学术语体润色、编译预检与盲审定稿复盘。",
+  "author": {
+    "name": "ninehills"
+  },
+  "homepage": "https://github.com/ninehills/skills/tree/main/.plugins/latex-thesis-writing",
+  "repository": "https://github.com/ninehills/skills",
+  "license": "MIT",
+  "category": "writing",
+  "keywords": [
+    "latex",
+    "thesis",
+    "academic-writing",
+    "tikz",
+    "pgfplots",
+    "xelatex"
+  ],
+  "skills": "./skills/"
+}

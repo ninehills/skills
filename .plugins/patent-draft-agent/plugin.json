@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "patent-draft-agent",
+  "version": "1.0.0",
+  "description": "根据技术方案描述、架构文档或代码实现撰写符合中国专利实务规范的专利技术交底书（覆盖要素核验、现有技术检索、正文与 Mermaid 附图撰写及静态质检）。",
+  "author": {
+    "name": "ninehills",
+    "url": "https://github.com/ninehills"
+  },
+  "homepage": "https://github.com/ninehills/skills/tree/main/.plugins/patent-draft-agent",
+  "repository": "https://github.com/ninehills/skills",
+  "license": "MIT",
+  "keywords": [
+    "patent",
+    "disclosure",
+    "prior-art",
+    "cnipa",
+    "mermaid"
+  ]
+}

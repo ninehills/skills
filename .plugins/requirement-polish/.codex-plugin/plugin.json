@@ -1,0 +1,26 @@
+{
+  "name": "requirement-polish",
+  "version": "1.0.0",
+  "description": "Turn a rough idea, vague request, or draft prompt into a deep, copy-ready task brief and verification checklist for an AI coding agent.",
+  "author": {
+    "name": "ninehills"
+  },
+  "homepage": "https://github.com/ninehills/skills/tree/main/.plugins/requirement-polish",
+  "repository": "https://github.com/ninehills/skills",
+  "license": "MIT",
+  "keywords": [
+    "requirements",
+    "prompt-engineering",
+    "task-brief",
+    "specification"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Requirement Polish",
+    "shortDescription": "Clarify requirements into copy-ready coding agent task briefs",
+    "longDescription": "Turn a rough idea, vague request, or draft prompt into a deep, copy-ready task brief and verification checklist for an AI coding agent.",
+    "developerName": "ninehills",
+    "category": "Productivity",
+    "websiteURL": "https://github.com/ninehills/skills/tree/main/.plugins/requirement-polish"
+  }
+}

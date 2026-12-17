@@ -1,0 +1,20 @@
+{
+  "name": "requirement-polish-zh",
+  "displayName": "需求打磨与任务说明生成",
+  "version": "1.0.0",
+  "description": "将模糊想法、初步需求或草稿提示词梳理为可直接交给 AI 编程工具执行的任务说明与验收核对表。",
+  "author": {
+    "name": "ninehills"
+  },
+  "homepage": "https://github.com/ninehills/skills/tree/main/.plugins/requirement-polish-zh",
+  "repository": "https://github.com/ninehills/skills",
+  "license": "MIT",
+  "category": "productivity",
+  "keywords": [
+    "requirements",
+    "task-brief",
+    "specification",
+    "chinese"
+  ],
+  "skills": "./skills/"
+}

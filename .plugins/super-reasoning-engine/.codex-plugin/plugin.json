@@ -1,0 +1,27 @@
+{
+  "name": "super-reasoning-engine",
+  "version": "1.0.0",
+  "description": "基于 Roofline 模型、信息论访存下界与排队论估算大语言模型推理物理性能上界（SOL），并监督单假设推理内核及服务优化循环。",
+  "author": {
+    "name": "ninehills"
+  },
+  "homepage": "https://github.com/ninehills/skills/tree/main/.plugins/super-reasoning-engine",
+  "repository": "https://github.com/ninehills/skills",
+  "license": "MIT",
+  "keywords": [
+    "llm-inference",
+    "roofline",
+    "speed-of-light",
+    "gpu",
+    "optimization"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "大模型推理物理上界与受控优化引擎",
+    "shortDescription": "LLM 推理 Roofline / SOL 性能上界估算与受控优化循环",
+    "longDescription": "基于 Roofline 模型、信息论访存下界与排队论估算大语言模型推理物理性能上界（SOL），并监督单假设推理内核及服务优化循环。",
+    "developerName": "ninehills",
+    "category": "Engineering",
+    "websiteURL": "https://github.com/ninehills/skills/tree/main/.plugins/super-reasoning-engine"
+  }
+}

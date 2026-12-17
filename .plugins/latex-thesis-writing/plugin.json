@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "latex-thesis-writing",
+  "version": "1.0.0",
+  "description": "中文学位论文（本科、硕士、博士）LaTeX 项目搭建、章节撰写、TikZ/PGFPlots 矢量图表绘制、学术语体润色、编译预检与盲审定稿复盘。",
+  "author": {
+    "name": "ninehills",
+    "url": "https://github.com/ninehills"
+  },
+  "homepage": "https://github.com/ninehills/skills/tree/main/.plugins/latex-thesis-writing",
+  "repository": "https://github.com/ninehills/skills",
+  "license": "MIT",
+  "keywords": [
+    "latex",
+    "thesis",
+    "academic-writing",
+    "tikz",
+    "pgfplots",
+    "xelatex"
+  ]
+}

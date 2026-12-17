@@ -1,0 +1,22 @@
+{
+  "name": "pstack",
+  "displayName": "pstack",
+  "version": "1.0.0",
+  "description": "通用多环境工程与验证套件（含启动前置 env 加载与 zeron / codex / claude-code / antigravity / herdr-app 中文环境适配、22 个 Playbook、35 个专项工作流与 24 条工程原则）。",
+  "author": {
+    "name": "ninehills"
+  },
+  "homepage": "https://github.com/ninehills/skills/tree/main/.plugins/pstack",
+  "repository": "https://github.com/ninehills/skills",
+  "license": "MIT",
+  "category": "developer-tools",
+  "keywords": [
+    "pstack",
+    "workflow",
+    "playbook",
+    "principles",
+    "subagents",
+    "verification"
+  ],
+  "skills": "./skills/"
+}

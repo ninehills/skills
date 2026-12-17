@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "ninehills-skills",
-  "description": "面向工程工作流、中文学位论文 LaTeX 写作、中国专利技术交底书撰写、需求澄清与大模型推理 Roofline 性能优化的显式调用 Agent 技能仓库。",
+  "description": "面向工程工作流、中文学位论文 LaTeX 写作、中国专利技术交底书撰写、需求澄清与大模型推理 Roofline 性能优化的显式调用 Agent 插件与技能市场。",
   "owner": {
     "name": "ninehills"
   },
@@ -14,14 +14,10 @@
         "name": "ninehills",
         "url": "https://github.com/ninehills"
       },
-      "homepage": "https://github.com/ninehills/skills/tree/main/latex-thesis-writing",
+      "homepage": "https://github.com/ninehills/skills/tree/main/.plugins/latex-thesis-writing",
       "repository": "https://github.com/ninehills/skills",
       "category": "writing",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./latex-thesis-writing"
-      ]
+      "source": "./.plugins/latex-thesis-writing"
     },
     {
       "name": "patent-draft-agent",
@@ -31,14 +27,10 @@
         "name": "ninehills",
         "url": "https://github.com/ninehills"
       },
-      "homepage": "https://github.com/ninehills/skills/tree/main/patent-draft-agent",
+      "homepage": "https://github.com/ninehills/skills/tree/main/.plugins/patent-draft-agent",
       "repository": "https://github.com/ninehills/skills",
       "category": "writing",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./patent-draft-agent"
-      ]
+      "source": "./.plugins/patent-draft-agent"
     },
     {
       "name": "pstack",
@@ -48,14 +40,10 @@
         "name": "ninehills",
         "url": "https://github.com/ninehills"
       },
-      "homepage": "https://github.com/ninehills/skills/tree/main/pstack",
+      "homepage": "https://github.com/ninehills/skills/tree/main/.plugins/pstack",
       "repository": "https://github.com/ninehills/skills",
       "category": "development",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./pstack"
-      ]
+      "source": "./.plugins/pstack"
     },
     {
       "name": "requirement-polish",
@@ -65,14 +53,10 @@
         "name": "ninehills",
         "url": "https://github.com/ninehills"
       },
-      "homepage": "https://github.com/ninehills/skills/tree/main/requirement-polish",
+      "homepage": "https://github.com/ninehills/skills/tree/main/.plugins/requirement-polish",
       "repository": "https://github.com/ninehills/skills",
       "category": "productivity",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./requirement-polish"
-      ]
+      "source": "./.plugins/requirement-polish"
     },
     {
       "name": "requirement-polish-zh",
@@ -82,14 +66,10 @@
         "name": "ninehills",
         "url": "https://github.com/ninehills"
       },
-      "homepage": "https://github.com/ninehills/skills/tree/main/requirement-polish-zh",
+      "homepage": "https://github.com/ninehills/skills/tree/main/.plugins/requirement-polish-zh",
       "repository": "https://github.com/ninehills/skills",
       "category": "productivity",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./requirement-polish-zh"
-      ]
+      "source": "./.plugins/requirement-polish-zh"
     },
     {
       "name": "super-reasoning-engine",
@@ -99,36 +79,10 @@
         "name": "ninehills",
         "url": "https://github.com/ninehills"
       },
-      "homepage": "https://github.com/ninehills/skills/tree/main/super-reasoning-engine",
+      "homepage": "https://github.com/ninehills/skills/tree/main/.plugins/super-reasoning-engine",
       "repository": "https://github.com/ninehills/skills",
       "category": "development",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./super-reasoning-engine"
-      ]
-    },
-    {
-      "name": "ninehills-skills",
-      "description": "一次性安装仓库内全部 6 个显式调用技能（latex-thesis-writing、patent-draft-agent、pstack、requirement-polish、requirement-polish-zh、super-reasoning-engine）。",
-      "version": "1.0.0",
-      "author": {
-        "name": "ninehills",
-        "url": "https://github.com/ninehills"
-      },
-      "homepage": "https://github.com/ninehills/skills",
-      "repository": "https://github.com/ninehills/skills",
-      "category": "productivity",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./latex-thesis-writing",
-        "./patent-draft-agent",
-        "./pstack",
-        "./requirement-polish",
-        "./requirement-polish-zh",
-        "./super-reasoning-engine"
-      ]
+      "source": "./.plugins/super-reasoning-engine"
     }
   ]
 }

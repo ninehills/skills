@@ -5,16 +5,76 @@
   },
   "plugins": [
     {
-      "name": "ninehills-skills",
+      "name": "latex-thesis-writing",
       "source": {
         "source": "local",
-        "path": "./"
+        "path": "./.plugins/latex-thesis-writing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "patent-draft-agent",
+      "source": {
+        "source": "local",
+        "path": "./.plugins/patent-draft-agent"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "pstack",
+      "source": {
+        "source": "local",
+        "path": "./.plugins/pstack"
       },
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_INSTALL"
       },
       "category": "Developer Tools"
+    },
+    {
+      "name": "requirement-polish",
+      "source": {
+        "source": "local",
+        "path": "./.plugins/requirement-polish"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "requirement-polish-zh",
+      "source": {
+        "source": "local",
+        "path": "./.plugins/requirement-polish-zh"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "super-reasoning-engine",
+      "source": {
+        "source": "local",
+        "path": "./.plugins/super-reasoning-engine"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Engineering"
     }
   ]
 }
