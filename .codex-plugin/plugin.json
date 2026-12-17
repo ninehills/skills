@@ -1,0 +1,36 @@
+{
+  "name": "ninehills-skills",
+  "version": "1.0.0",
+  "description": "面向工程工作流、中文学位论文 LaTeX 写作、中国专利技术交底书撰写、需求澄清与大模型推理 Roofline 性能优化的显式调用 Agent 技能合集。",
+  "author": {
+    "name": "ninehills"
+  },
+  "homepage": "https://github.com/ninehills/skills",
+  "repository": "https://github.com/ninehills/skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "pstack",
+    "latex-thesis",
+    "patent-disclosure",
+    "requirement-polish",
+    "llm-inference",
+    "roofline"
+  ],
+  "skills": [
+    "./latex-thesis-writing",
+    "./patent-draft-agent",
+    "./pstack",
+    "./requirement-polish",
+    "./requirement-polish-zh",
+    "./super-reasoning-engine"
+  ],
+  "interface": {
+    "displayName": "Ninehills Skills",
+    "shortDescription": "显式调用的工程、论文、专利、需求与推理优化技能合集",
+    "longDescription": "包含 latex-thesis-writing、patent-draft-agent、pstack、requirement-polish、requirement-polish-zh 与 super-reasoning-engine 共 6 个仅显式调用技能。",
+    "developerName": "ninehills",
+    "category": "Developer Tools",
+    "websiteURL": "https://github.com/ninehills/skills"
+  }
+}
