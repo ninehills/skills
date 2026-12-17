@@ -2,20 +2,21 @@
 
 Agent 插件与技能仓库。仓库内全部技能默认标记为仅显式调用（`SKILL.md` 设置 `disable-model-invocation: true`，`agents/openai.yaml` 设置 `allow_implicit_invocation: false`），不占用默认系统提示词配额。
 
-仓库采用双层兼容结构：
-- 真实插件与技能文件位于 `.plugins/<name>/`（符合 [Agent Plugins 1.0.0](https://agent-plugins.org) 规范，包含带 `$schema` 的 `plugin.json`、各平台扩展清单与 `skills/<name>/SKILL.md`），支持通过各端插件市场按单个插件独立安装，且隐藏目录 `.plugins/` 不会被递归技能扫描器重复加载。
-- 仓库根目录保留 `<name> -> .plugins/<name>/skills/<name>` 相对符号链接，兼容直接 `git clone` 作为 `skills` 目录（如 `~/.claude/skills`、`~/.codex/skills`、`~/.agents/skills`、`~/.gemini/config/skills`）或按根子路径软链单个技能的传统用法。
+仓库采用实体根目录加插件镜像结构：
+- 仓库根目录 `<name>/` 存放全部技能实体文件，直接兼容 Magpie（GitHub 同步与本地目录扫描）、直接 `git clone` 作为 `skills` 目录及 `npx skills add`，不引入根目录软链接。
+- 隐藏目录 `.plugins/<name>/` 按 [Agent Plugins 1.0.0](https://agent-plugins.org) 规范提供各独立插件的 `plugin.json`（含 `$schema`）、平台扩展清单与 `skills/<name>/` 镜像副本，供 ETA、Claude Code、OpenAI Codex、Cursor 与 Antigravity 插件市场按单插件独立检出与安装；隐藏前缀 `.plugins/` 使各类技能扫描器在直接克隆仓库时不产生重复加载。
+- 维护规范：修改根目录 `<name>/` 内容后，执行 `python3 .plugins/sync.py` 同步至 `.plugins/<name>/skills/<name>/`（可用 `python3 .plugins/sync.py --check` 校验一致性）。
 
 ## 技能与插件列表
 
 | 名称 | 说明 | 来源 |
 | --- | --- | --- |
-| [latex-thesis-writing](.plugins/latex-thesis-writing/skills/latex-thesis-writing/) | 中文学位论文 LaTeX 工程搭建、高校模板适配、TikZ/PGFPlots 矢量图表、去 AI 痕迹润色与盲审定稿复盘 | [zuoliangyu/LaTeX-Thesis-Writing](https://github.com/zuoliangyu/LaTeX-Thesis-Writing)、[jinhui-skills](https://github.com/LSTM-Kirigaya/jinhui-skills) |
-| [patent-draft-agent](.plugins/patent-draft-agent/skills/patent-draft-agent/) | 中国专利技术交底书四阶段渐进式撰写、现有技术对比检索、Mermaid 附图生成与反 AI Slop 静态质检 | 自建重构 |
-| [pstack](.plugins/pstack/skills/pstack/) | 通用多环境工程与验证套件（含启动前置 `env` 加载与 `zeron` / `codex` / `claude-code` / `antigravity` / `herdr-app` 中文环境适配、22 个 Playbook、35 个专项工作流与 24 条工程原则） | [cursor/plugins `pstack/skills`](https://github.com/cursor/plugins/tree/main/pstack/skills) |
-| [requirement-polish](.plugins/requirement-polish/skills/requirement-polish/) | 将模糊想法或草稿提示词梳理为结构化任务说明与交付前核对表（英文版） | [colaskill.com/zh/requirement-polish](https://colaskill.com/zh/requirement-polish/) |
-| [requirement-polish-zh](.plugins/requirement-polish-zh/skills/requirement-polish-zh/) | 将模糊想法或草稿提示词梳理为结构化任务说明与交付前核对表（中文版） | [colaskill.com/zh/requirement-polish](https://colaskill.com/zh/requirement-polish/) |
-| [super-reasoning-engine](.plugins/super-reasoning-engine/skills/super-reasoning-engine/) | 大语言模型推理 Roofline / Speed-of-Light 物理性能上界估算与受控单假设优化闭环 | [HappyFox001/Super-Reasoning-Engine](https://github.com/HappyFox001/Super-Reasoning-Engine) |
+| [latex-thesis-writing](latex-thesis-writing/) | 中文学位论文 LaTeX 工程搭建、高校模板适配、TikZ/PGFPlots 矢量图表、去 AI 痕迹润色与盲审定稿复盘 | [zuoliangyu/LaTeX-Thesis-Writing](https://github.com/zuoliangyu/LaTeX-Thesis-Writing)、[jinhui-skills](https://github.com/LSTM-Kirigaya/jinhui-skills) |
+| [patent-draft-agent](patent-draft-agent/) | 中国专利技术交底书四阶段渐进式撰写、现有技术对比检索、Mermaid 附图生成与反 AI Slop 静态质检 | 自建重构 |
+| [pstack](pstack/) | 通用多环境工程与验证套件（含启动前置 `env` 加载与 `zeron` / `codex` / `claude-code` / `antigravity` / `herdr-app` 中文环境适配、22 个 Playbook、35 个专项工作流与 24 条工程原则） | [cursor/plugins `pstack/skills`](https://github.com/cursor/plugins/tree/main/pstack/skills) |
+| [requirement-polish](requirement-polish/) | 将模糊想法或草稿提示词梳理为结构化任务说明与交付前核对表（英文版） | [colaskill.com/zh/requirement-polish](https://colaskill.com/zh/requirement-polish/) |
+| [requirement-polish-zh](requirement-polish-zh/) | 将模糊想法或草稿提示词梳理为结构化任务说明与交付前核对表（中文版） | [colaskill.com/zh/requirement-polish](https://colaskill.com/zh/requirement-polish/) |
+| [super-reasoning-engine](super-reasoning-engine/) | 大语言模型推理 Roofline / Speed-of-Light 物理性能上界估算与受控单假设优化闭环 | [HappyFox001/Super-Reasoning-Engine](https://github.com/HappyFox001/Super-Reasoning-Engine) |
 
 ## 安装方式
 
@@ -68,9 +69,9 @@ agy plugin install https://github.com/ninehills/skills/tree/main/.plugins/pstack
 
 在 Cursor 交互会话中执行 `/add-plugin` 并输入 `ninehills/skills`（或配置市场地址 `https://raw.githubusercontent.com/ninehills/skills/HEAD/.cursor-plugin/marketplace.json`），按需选择单个插件安装。
 
-### 6. 直接克隆作为 `skills` 目录（或 `npx skills` / Magpie）
+### 6. 直接克隆作为 `skills` 目录、Magpie 与 `npx skills`
 
-直接克隆为全局或工作区技能目录（通过根目录相对符号链接直接暴露 `<skills-dir>/<skill-name>/SKILL.md`）：
+直接克隆为全局或工作区技能目录：
 
 ```bash
 git clone https://github.com/ninehills/skills.git ~/.agents/skills
@@ -83,7 +84,7 @@ git clone https://github.com/ninehills/skills.git ~/workspace/skills
 ln -s ~/workspace/skills/pstack ~/.claude/skills/pstack
 ```
 
-也可通过 `skills` CLI 安装：
+也可通过 `skills` CLI 安装，或在 Magpie Library 中添加 `ninehills/skills`（GitHub 源）或本地克隆路径 `~/workspace/skills`：
 
 ```bash
 npx skills add ninehills/skills

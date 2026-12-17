@@ -1,0 +1,164 @@
+\geometry{top=2.54cm, bottom=2.54cm, left=3.17cm, right=3.17cm}
+\linespread{1.5}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+
+\counterwithin{figure}{chapter}
+\counterwithin{table}{chapter}
+
+\setlength{\textfloatsep}{0.7\baselineskip plus 0.2\baselineskip minus 0.2\baselineskip}
+\setlength{\floatsep}{0.6\baselineskip plus 0.2\baselineskip minus 0.2\baselineskip}
+\setlength{\intextsep}{0.6\baselineskip plus 0.2\baselineskip minus 0.2\baselineskip}
+
+% fontspec 的 \IfFontExistsTF 在 false 分支会调用 expl3 映射，不可置于 \newcommand 内，故先探测为布尔量
+\makeatletter
+\newif\ifthesis@hasSimSun        \IfFontExistsTF{SimSun}{\thesis@hasSimSuntrue}{}
+\newif\ifthesis@hasSimHei        \IfFontExistsTF{SimHei}{\thesis@hasSimHeitrue}{}
+\newif\ifthesis@hasFangSong      \IfFontExistsTF{FangSong}{\thesis@hasFangSongtrue}{}
+\newif\ifthesis@hasSTZhongsong   \IfFontExistsTF{STZhongsong}{\thesis@hasSTZhongsongtrue}{}
+\newif\ifthesis@hasSTSong        \IfFontExistsTF{STSong}{\thesis@hasSTSongtrue}{}
+\newif\ifthesis@hasSTFangsong    \IfFontExistsTF{STFangsong}{\thesis@hasSTFangsongtrue}{}
+\newif\ifthesis@hasNotoSerifCJK  \IfFontExistsTF{Noto Serif CJK SC}{\thesis@hasNotoSerifCJKtrue}{}
+\newif\ifthesis@hasNotoSansCJK   \IfFontExistsTF{Noto Sans CJK SC}{\thesis@hasNotoSansCJKtrue}{}
+\newif\ifthesis@hasSongtiSC      \IfFontExistsTF{Songti SC}{\thesis@hasSongtiSCtrue}{}
+\newif\ifthesis@hasHeitiSC       \IfFontExistsTF{Heiti SC}{\thesis@hasHeitiSCtrue}{}
+\newif\ifthesis@hasTimes         \IfFontExistsTF{Times New Roman}{\thesis@hasTimestrue}{}
+\newif\ifthesis@hasArial         \IfFontExistsTF{Arial}{\thesis@hasArialtrue}{}
+\newif\ifthesis@hasCourier       \IfFontExistsTF{Courier New}{\thesis@hasCouriertrue}{}
+\newif\ifthesis@hasLibSerif      \IfFontExistsTF{Liberation Serif}{\thesis@hasLibSeriftrue}{}
+\newif\ifthesis@hasLibSans       \IfFontExistsTF{Liberation Sans}{\thesis@hasLibSanstrue}{}
+\newif\ifthesis@hasLibMono       \IfFontExistsTF{Liberation Mono}{\thesis@hasLibMonotrue}{}
+\newif\ifthesis@hasGyreTermes    \IfFontExistsTF{TeX Gyre Termes}{\thesis@hasGyreTermestrue}{}
+\newif\ifthesis@hasGyreHeros     \IfFontExistsTF{TeX Gyre Heros}{\thesis@hasGyreHerostrue}{}
+\newif\ifthesis@hasGyreCursor    \IfFontExistsTF{TeX Gyre Cursor}{\thesis@hasGyreCursortrue}{}
+
+\ifthesis@hasSimSun
+  \setCJKmainfont{SimSun}[AutoFakeBold=2.5]
+  \newCJKfontfamily{\songti}{SimSun}
+\else\ifthesis@hasNotoSerifCJK
+  \setCJKmainfont{Noto Serif CJK SC}[AutoFakeBold=2.5]
+  \newCJKfontfamily{\songti}{Noto Serif CJK SC}
+\else\ifthesis@hasSongtiSC
+  \setCJKmainfont{Songti SC}[AutoFakeBold=2.5]
+  \newCJKfontfamily{\songti}{Songti SC}
+\else
+  \PackageError{thesis-fonts}{No CJK serif font found (SimSun / Noto Serif CJK SC / Songti SC)}{Install one or edit setup/format.tex.}
+\fi\fi\fi
+
+\ifthesis@hasSimHei
+  \setCJKsansfont{SimHei}[AutoFakeBold=2.5]
+  \newCJKfontfamily{\heiti}{SimHei}[AutoFakeBold=2.5]
+\else\ifthesis@hasNotoSansCJK
+  \setCJKsansfont{Noto Sans CJK SC}[AutoFakeBold=2.5]
+  \newCJKfontfamily{\heiti}{Noto Sans CJK SC}[AutoFakeBold=2.5]
+\else\ifthesis@hasHeitiSC
+  \setCJKsansfont{Heiti SC}[AutoFakeBold=2.5]
+  \newCJKfontfamily{\heiti}{Heiti SC}[AutoFakeBold=2.5]
+\else
+  \PackageError{thesis-fonts}{No CJK sans font found (SimHei / Noto Sans CJK SC / Heiti SC)}{Install one or edit setup/format.tex.}
+\fi\fi\fi
+
+\ifthesis@hasFangSong
+  \setCJKmonofont{FangSong}
+  \newCJKfontfamily{\fangsong}{FangSong}
+\else\ifthesis@hasSTFangsong
+  \setCJKmonofont{STFangsong}
+  \newCJKfontfamily{\fangsong}{STFangsong}
+\else\ifthesis@hasSimSun
+  \setCJKmonofont{SimSun}
+  \newCJKfontfamily{\fangsong}{SimSun}
+\else\ifthesis@hasNotoSerifCJK
+  \setCJKmonofont{Noto Serif CJK SC}
+  \newCJKfontfamily{\fangsong}{Noto Serif CJK SC}
+\else\ifthesis@hasSongtiSC
+  \setCJKmonofont{Songti SC}
+  \newCJKfontfamily{\fangsong}{Songti SC}
+\else
+  \PackageError{thesis-fonts}{No CJK mono/fangsong font found}{Install FangSong or Noto CJK.}
+\fi\fi\fi\fi\fi
+
+\ifthesis@hasSTZhongsong
+  \newCJKfontfamily{\huawenzhongsong}{STZhongsong}
+\else\ifthesis@hasSTSong
+  \newCJKfontfamily{\huawenzhongsong}{STSong}
+\else\ifthesis@hasSimSun
+  \newCJKfontfamily{\huawenzhongsong}{SimSun}
+\else\ifthesis@hasNotoSerifCJK
+  \newCJKfontfamily{\huawenzhongsong}{Noto Serif CJK SC}
+\else\ifthesis@hasSongtiSC
+  \newCJKfontfamily{\huawenzhongsong}{Songti SC}
+\else
+  \PackageError{thesis-fonts}{No CJK cover font found}{Install STZhongsong or Noto CJK.}
+\fi\fi\fi\fi\fi
+
+\ifthesis@hasTimes
+  \setmainfont{Times New Roman}
+\else\ifthesis@hasLibSerif
+  \setmainfont{Liberation Serif}
+\else\ifthesis@hasGyreTermes
+  \setmainfont{TeX Gyre Termes}
+\else
+  \PackageError{thesis-fonts}{No Latin serif font found}{Install Times New Roman or TeX Gyre Termes.}
+\fi\fi\fi
+
+\ifthesis@hasArial
+  \setsansfont{Arial}
+\else\ifthesis@hasLibSans
+  \setsansfont{Liberation Sans}
+\else\ifthesis@hasGyreHeros
+  \setsansfont{TeX Gyre Heros}
+\else
+  \PackageError{thesis-fonts}{No Latin sans font found}{Install Arial or TeX Gyre Heros.}
+\fi\fi\fi
+
+\ifthesis@hasCourier
+  \setmonofont{Courier New}
+\else\ifthesis@hasLibMono
+  \setmonofont{Liberation Mono}
+\else\ifthesis@hasGyreCursor
+  \setmonofont{TeX Gyre Cursor}
+\else
+  \PackageError{thesis-fonts}{No Latin mono font found}{Install Courier New or TeX Gyre Cursor.}
+\fi\fi\fi
+\makeatother
+
+\setlength{\headheight}{16pt}
+
+\titleformat{\chapter}{\centering\heiti\fontsize{18pt}{27pt}\selectfont}{第\,\thechapter\,章}{1em}{}
+\titlespacing*{\chapter}{0pt}{2.8mm}{2.8mm}
+
+\titleformat{\section}{\heiti\fontsize{16pt}{24pt}\selectfont}{\thesection}{1em}{}
+\titlespacing*{\section}{0pt}{2.8mm}{2.8mm}
+
+\titleformat{\subsection}{\heiti\fontsize{14pt}{21pt}\selectfont}{\thesubsection}{1em}{}
+\titlespacing*{\subsection}{0pt}{2.8mm}{2.8mm}
+
+\captionsetup[figure]{labelsep=quad, font={small, rm}, position=bottom}
+\captionsetup[table]{labelsep=quad, font={small, rm}, position=top}
+\setlength{\abovecaptionskip}{0.35\baselineskip}
+\setlength{\belowcaptionskip}{0.2\baselineskip}
+
+\lstset{
+    basicstyle=\ttfamily\footnotesize,
+    numbers=left,
+    numberstyle=\tiny,
+    frame=single,
+    breaklines=true,
+    captionpos=b,
+    tabsize=4
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{\fontsize{10.5pt}{15.75pt}\selectfont\ifthesisblind\ThesisDegreeLabel\else\ThesisUniversity\ThesisDegreeLabel\fi}
+\fancyfoot[C]{\fontsize{10.5pt}{15.75pt}\selectfont\thepage}
+\renewcommand{\headrulewidth}{0.65pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \fancyhead[C]{\fontsize{10.5pt}{15.75pt}\selectfont\ifthesisblind\ThesisDegreeLabel\else\ThesisUniversity\ThesisDegreeLabel\fi}%
+  \fancyfoot[C]{\fontsize{10.5pt}{15.75pt}\selectfont\thepage}%
+  \renewcommand{\headrulewidth}{0.65pt}%
+}
