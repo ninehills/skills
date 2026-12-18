@@ -1,0 +1,4 @@
+.DS_Store
+*.skill
+.omc/
+.cache/

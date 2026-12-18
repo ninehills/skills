@@ -1,0 +1,30 @@
+{
+  "name": "apple-design",
+  "displayName": "Apple Design by lifefarmer",
+  "version": "1.2.3",
+  "description": "Reviews and improves iOS, macOS, and cross-platform UI/UX against Apple's Human Interface Guidelines.",
+  "author": {
+    "name": "lifefarmer",
+    "url": "https://github.com/dickwu"
+  },
+  "homepage": "https://github.com/dickwu/apple-design-skill",
+  "repository": "https://github.com/dickwu/apple-design-skill",
+  "license": "MIT",
+  "keywords": [
+    "apple-hig",
+    "design-review",
+    "ios",
+    "macos",
+    "accessibility",
+    "liquid-glass",
+    "flutter",
+    "react-native",
+    "tauri",
+    "electron",
+    "swiftui",
+    "agent-skills"
+  ],
+  "icon": "./assets/icon.svg",
+  "supportUrl": "https://github.com/dickwu/apple-design-skill/issues",
+  "skills": "./skills/"
+}
